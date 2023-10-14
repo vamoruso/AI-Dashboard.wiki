@@ -1,0 +1,15 @@
+Welcome to the AI-Dashboard wiki!
+
+Generative AI images sites:
+* [Adobe Firefly](https://firefly.adobe.com/generate/)
+* [Bing text to image creator](https://www.bing.com/create)
+
+
+Generative text content 
+* [Google Bard](https://bard.google.com/)
+* [Chat GPT](https://chat.openai.com/)
+* [Claude AI ](https://claude.ai/)
+
+
+Programmer aid tools
+[Cursor by Red Hat](https://cursor.sh/)
