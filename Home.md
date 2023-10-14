@@ -12,4 +12,4 @@ Generative text content
 
 
 Programmer aid tools
-[Cursor by Red Hat](https://cursor.sh/)
+* [Cursor by Red Hat](https://cursor.sh/)
