@@ -5,7 +5,7 @@ Generative AI images sites:
 * [Bing text to image creator](https://www.bing.com/create)
 
 
-Generative text content 
+Generative text content site :
 * [Google Bard](https://bard.google.com/)
 * [Chat GPT](https://chat.openai.com/)
 * [Claude AI ](https://claude.ai/)
