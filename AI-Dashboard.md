@@ -18,4 +18,4 @@ LLM Guide sites
 * [Prompt Guide](https://www.promptingguide.ai/)
 
 AI Video & Images processing
-* [Audio translation](https://www.dubdub.ai/)
+* [Audio translation by dubdub](https://www.dubdub.ai/)
