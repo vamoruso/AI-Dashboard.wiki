@@ -13,3 +13,7 @@ Generative text content
 
 Programmer aid tools
 * [Cursor by Red Hat](https://cursor.sh/)
+
+LLM Guide sites
+* [Prompt Guide](https://www.promptingguide.ai/)
+
