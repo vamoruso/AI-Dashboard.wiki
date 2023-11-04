@@ -5,11 +5,11 @@ Generative AI images sites:
 * [Bing text to image creator](https://www.bing.com/create)
 
 
-Generative text content site :
+Generative text content site (LLM) :
 * [Google Bard](https://bard.google.com/)
 * [Chat GPT](https://chat.openai.com/)
 * [Claude AI ](https://claude.ai/)
-
+* [Phind](https://www.phind.com/)
 
 Programmer aid tools
 * [Cursor by Red Hat](https://cursor.sh/)
