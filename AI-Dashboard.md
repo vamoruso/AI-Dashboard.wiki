@@ -16,6 +16,8 @@ Programmer aid tools
 
 LLM Guide sites
 * [Prompt Guide](https://www.promptingguide.ai/)
+* [LM Studio - discover LLM](https://lmstudio.ai/)
+
 
 AI Video & Images processing
 * [Audio translation by dubdub](https://www.dubdub.ai/)
